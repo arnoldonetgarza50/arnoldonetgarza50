@@ -1,0 +1,10 @@
+{
+  "name": "arnoldonetgarza50",
+  "version": "1.0.0",
+  "description": "Profile repo for arnoldonetgarza50 showcasing 3 main projects in AI, Tokenization, and Bitcoin: ai-vision-sandbox, erc20-audit-cli, and btc-node-monitor. Central hub for open-source experimentation and analytics.",
+  "main": "bin/autoinit.js",
+  "bin": { "autoinit": "./bin/autoinit.js" },
+  "scripts": { "start": "node bin/autoinit.js" },
+  "dependencies": { "axios": "^1.6.2", "inquirer": "^9.2.0" },
+  "license": "MIT"
+}
