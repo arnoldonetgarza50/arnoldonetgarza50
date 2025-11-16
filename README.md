@@ -1,18 +1,19 @@
-# Hey, I’m deingmster 👋  
+# Hey, I’m arnoldonetgarza50 👋  
 
-![Mantis](https://static.wikia.nocookie.net/gotg-disney/images/4/48/Mantis.png/revision/latest?cb=20170602225102)
+![Cosmo](https://static.wikia.nocookie.net/marvels-guardians-of-the-galaxy/images/9/9c/Cosmo.png/revision/latest?cb=20211026213758)
 
 ## About Me  
-I build open-source tools in **AI**, **Tokenization**, and **Bitcoin** — focusing on real-time analytics and interactive simulations.  
-I like to make projects that are visual, engaging, and educational.
+I build open-source tools in **AI**, **Tokenization**, and **Bitcoin** — focusing on interactive simulations, blockchain analytics, and edge-computation projects.  
+I like to create projects that are visual, practical, and push the boundaries of decentralized technology.
 
 - 🔭 Current projects:
-  - **ai-emotion-sim** — AI-based emotion recognition simulator  
-  - **crypto-token-tracker** — track token balances and transactions  
-  - **btc-block-visualizer** — visualize Bitcoin block and transaction flows  
-- 🌱 Learning: computer vision, blockchain analytics, and Python/Node.js integration  
-- 📫 Reach me: deingmster@gmail.com  
-- ⚡ Fun fact: I can feel your coding vibes  
+  - **gesture-ai-edge** — real-time hand gesture recognition for AR/VR  
+  - **code-summary-ai** — AI-powered summarization for code repositories  
+  - **nft-portfolio-cli** — NFT portfolio tracker across multiple blockchains  
+  - **lightning-pay-sim** — Bitcoin Lightning Network microtransaction simulator  
+- 🌱 Learning: computer vision, Ethereum token analytics, Lightning Network applications  
+- 📫 Reach me: arnoldonetgarza50@gmail.com  
+- ⚡ Fun fact: I like to imagine Cosmo as my coding assistant  
 
 ---
 
@@ -25,21 +26,26 @@ I like to make projects that are visual, engaging, and educational.
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Bitcoin](https://img.shields.io/badge/Bitcoin-F7931A?style=flat&logo=bitcoin&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-FF9900?style=flat&logo=OpenAI&logoColor=white)
 
 ---
 
 ## Featured Projects
 
-### **ai-emotion-sim**
-Simulates emotion recognition using AI models with webcam input.
+### **gesture-ai-edge**
+Detects and interprets hand gestures in real-time using lightweight AI models optimized for edge devices. Perfect for AR/VR and interactive applications.
 
-### **crypto-token-tracker**
-Tracks token balances and transaction stats across Ethereum testnets.
+### **code-summary-ai**
+Automatically generates concise summaries and documentation for code projects using LLMs. Helps developers understand large codebases quickly and improves knowledge sharing.
 
-### **btc-block-visualizer**
-Visualizes Bitcoin blockchain activity, including block and transaction flow.
+### **nft-portfolio-cli**
+Aggregates NFT holdings, tracks prices, and monitors market trends across multiple chains. Provides real-time stats and alerts on NFT collections.
+
+### **lightning-pay-sim**
+Simulates microtransactions on the Bitcoin Lightning Network. Useful for testing payment channels and routing efficiency without touching real BTC.
 
 ---
 
 ## Let’s Build Together  
-If you’re into AI, blockchain, or visualization tooling — let’s collaborate. Reach out anytime.
+If you’re into AI, blockchain, or edge-tech, I’d love to collaborate. Reach out anytime!
