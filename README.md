@@ -1,4 +1,4 @@
-# Hey, I’m arnoldonetgarza50 👋  
+# Hey'all, I’m arnoldonetgarza50 👋  
 
 ![Cosmo](https://static.wikia.nocookie.net/marvels-guardians-of-the-galaxy/images/9/9c/Cosmo.png/revision/latest?cb=20211026213758)
 
